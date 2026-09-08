@@ -8,7 +8,7 @@
 [![Build Status](https://img.shields.io/github/actions/workflow/status/Abhinav-gowda/Shadowfox-internship-project-IPL-Team-Website/main.yml?branch=main)]()
 
 
-## Table of Contents
+## Table of Contents.
 
 - [Description](#description)
 - [Features](#features)
