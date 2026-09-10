@@ -9,7 +9,7 @@
 
 
 ## Table of Contents
-
+.
 - [Description](#description)
 - [Features](#features)
 - [Tech Stack](#tech-stack)
