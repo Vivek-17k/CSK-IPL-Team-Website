@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT) <!-- Replace with actual license if available -->
 [![Build Status](https://img.shields.io/github/actions/workflow/status/Abhinav-gowda/Shadowfox-internship-project-IPL-Team-Website/main.yml?branch=main)]()
 
-
+.
 ## Table of Contents
 .
 - [Description](#description)
